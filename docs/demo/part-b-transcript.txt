@@ -1,0 +1,23 @@
+target: https://mcp.swatchdog.dev/mcp
+server: swatchdog-connector 1.27.2  (the version is the mcp SDK the image runs)
+
+== keyless — the one free lane ==
+  connected (keyless — the one free lane)
+  ✅ PASS  exactly one tool — check_design_drift
+  ✅ PASS  tool is check_design_drift
+  ✅ PASS  readOnlyHint: true
+  ✅ PASS  no pack resources (trimmed profile)
+  ✅ PASS  case 1 clean pass: ok=true, count=0 — {"ok": true, "count": 0, "violations": [], "skipped": ["spacing_tokens", "font_family", "font_size", "semantic_color"]}
+  ✅ PASS  case 2 drift caught: count=2 (color+radius), expected token+value present — {"ok": false, "count": 2, "violations": [{"axis": "color", "found": "#ff00ff", "at": "content:1", "expected": "color.primary", "expectedValue": "#b06ed0"}, {"axis": "radius", "found": "9px", "at": "content:1", "expected": "radius.md", "expectedValue": "6px"}], "skipped": ["spacing_tokens", "font_family", "font_size", "semantic_color"]}
+  ✅ PASS  case 3 empty tokens: actionable error, not a 500 — {"error": "no usable tokens found \u2014 expected at least one of color/radius/space/font/type (got: nothing). Re-extract the user's design tokens and confirm before checking."}
+  ✅ PASS  case 5 oversized code: error names the limit — {"error": "code is 262,145 characters; the limit is 262,144. Check the changed files or components one at a time."}
+
+== case 4 old Authorization header: ignored, same result ==
+  connected (case 4 old Authorization header: ignored, same result)
+  ✅ PASS  exactly one tool — check_design_drift
+  ✅ PASS  tool is check_design_drift
+  ✅ PASS  readOnlyHint: true
+  ✅ PASS  no pack resources (trimmed profile)
+  ✅ PASS  case 1 clean pass: ok=true, count=0 — {"ok": true, "count": 0, "violations": [], "skipped": ["spacing_tokens", "font_family", "font_size", "semantic_color"]}
+
+ALL GREEN — Part B cleared
