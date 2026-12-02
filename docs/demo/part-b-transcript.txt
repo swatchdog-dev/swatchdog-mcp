@@ -1,5 +1,5 @@
 target: https://mcp.swatchdog.dev/mcp
-server: swatchdog-connector 1.27.2  (the version is the mcp SDK the image runs)
+server: swatchdog-connector 1.27.2  
 
 == keyless — the one free lane ==
   connected (keyless — the one free lane)
